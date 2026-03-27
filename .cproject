@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?>
+<cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+    <storageModule moduleId="org.eclipse.cdt.core.settings">
+        <cconfiguration id="org.eclipse.cdt.make.core.buildConfig.1">
+            <storageModule
+                buildSystemId="org.eclipse.cdt.make.core.buildConfigurationData"
+                id="org.eclipse.cdt.make.core.buildConfig.1"
+                moduleId="org.eclipse.cdt.core.buildOutputProvider">
+                <externalSettings/>
+                <extensions>
+                    <extension id="org.eclipse.cdt.core.GNU_ELF"
+                        point="org.eclipse.cdt.core.BinaryParser"/>
+                    <extension id="org.eclipse.cdt.core.GASErrorParser"
+                        point="org.eclipse.cdt.core.ErrorParser"/>
+                    <extension id="org.eclipse.cdt.core.GmakeErrorParser"
+                        point="org.eclipse.cdt.core.ErrorParser"/>
+                    <extension id="org.eclipse.cdt.core.GLDErrorParser"
+                        point="org.eclipse.cdt.core.ErrorParser"/>
+                    <extension id="org.eclipse.cdt.core.CWDLocator"
+                        point="org.eclipse.cdt.core.ErrorParser"/>
+                    <extension id="org.eclipse.cdt.core.GCCErrorParser"
+                        point="org.eclipse.cdt.core.ErrorParser"/>
+                </extensions>
+            </storageModule>
+            <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+                <configuration
+                    artifactName="${ProjName}"
+                    buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe"
+                    cleanCommand="make clean"
+                    description="Default build using Makefile"
+                    id="org.eclipse.cdt.make.core.buildConfig.1"
+                    name="Default"
+                    parent="org.eclipse.cdt.make.core.buildConfig">
+                    <folderInfo id="org.eclipse.cdt.make.core.buildConfig.1."
+                        name="/" resourcePath="">
+                        <toolChain
+                            id="org.eclipse.cdt.make.core.toolChain.1"
+                            name="No ToolChain"
+                            superClass="org.eclipse.cdt.make.core.toolChain">
+                            <targetPlatform
+                                id="org.eclipse.cdt.make.core.platform.1"
+                                name=""
+                                superClass="org.eclipse.cdt.make.core.platform"/>
+                            <builder
+                                buildPath="${workspace_loc:/dino_oo}"
+                                id="org.eclipse.cdt.make.core.builder.1"
+                                keepEnvironmentInBuildfile="false"
+                                managedBuildOn="false"
+                                name="Gnu Make Builder"
+                                superClass="org.eclipse.cdt.make.core.builder"/>
+                            <tool id="org.eclipse.cdt.make.core.tool.1"
+                                name="No Tool"
+                                superClass="org.eclipse.cdt.make.core.tool"/>
+                        </toolChain>
+                    </folderInfo>
+                </configuration>
+            </storageModule>
+            <storageModule moduleId="org.eclipse.cdt.core.externalSettings"/>
+            <storageModule moduleId="scannerConfiguration">
+                <autodiscovery
+                    enabled="true"
+                    problemReportingEnabled="true"
+                    selectedProfileId="org.eclipse.cdt.make.core.GCCStandardMakePerProjectProfile"/>
+            </storageModule>
+            <!-- Include paths for Eclipse indexer (Ctrl+Space, navigation, etc.) -->
+            <storageModule moduleId="org.eclipse.cdt.core.pathentry">
+                <pathentry kind="inc" path="include"/>
+            </storageModule>
+        </cconfiguration>
+    </storageModule>
+    <storageModule moduleId="cdtBuildSystem" version="4.0.0">
+        <project id="dino_oo.org.eclipse.cdt.make.core.buildConfig.1"
+            moduleId="org.eclipse.cdt.make.core.buildConfig"/>
+    </storageModule>
+    <storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders"/>
+    <storageModule moduleId="refreshScope" versionNumber="2">
+        <configuration id="org.eclipse.cdt.make.core.buildConfig.1" name="Default">
+            <resource resourceType="PROJECT" workspacePath="/dino_oo"/>
+        </configuration>
+    </storageModule>
+</cproject>
